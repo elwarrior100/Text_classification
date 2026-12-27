@@ -1,0 +1,14 @@
+# Data files (not versioned)
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model weights
+*.bin
+*.pt
+*.pth
